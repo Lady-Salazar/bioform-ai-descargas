@@ -65,6 +65,6 @@ La app está **en desarrollo**: puede tener errores y recibirá mejoras.
 | Salazar Lady | [@Lady-Salazar](https://github.com/Lady-Salazar) |
 | Tuquerres Rommel | [@RoyalMejia90](https://github.com/RoyalMejia90) |
 
-Proyecto PROJECT-IIS2026 · Artificial Intelligence · Yachay Tech University · 2026
+Proyecto PROJECT-IIS2026 · Advanced Programming · Yachay Tech University · 2026
 
 **Versión actual:** `v0.3.3-alpha` (acceso anticipado)
