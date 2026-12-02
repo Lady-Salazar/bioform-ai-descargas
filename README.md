@@ -39,15 +39,16 @@ La app está **en desarrollo**: puede tener errores y recibirá mejoras.
 
 1. Haz tu pago de **1,00 USD** por transferencia, DeUna o en efectivo a un integrante del equipo.
 2. Envía la captura del pago a **leicamila11@gmail.com** con tu nombre.
-3. Recibes tu **comprobante de venta** y el enlace de descarga.
+3. Recibes tu **comprobante de venta** y tu **código único de activación** (formato `BF-XXXX-XXXX`).
 
 ## ⬇️ Instalación
 
-1. Descarga el archivo **`BioFormAI-v0.3.3.apk`** desde [Releases](../../releases/latest).
+1. Descarga el archivo **`BioFormAI-v0.4.0.apk`** desde [Releases](../../releases/latest).
 2. Ábrelo en tu teléfono. Si Android lo pide, permite **"Instalar apps desconocidas"** para tu navegador o administrador de archivos.
 3. Abre BioForm AI, crea tu cuenta y acepta el consentimiento de datos.
-4. Concede **todos los permisos** de Health Connect que pide la app.
-5. Toca **"Cargar mis datos"** y revisa tu consejo en el **AI Coach**.
+4. Escribe tu **código de activación** y toca **Activar**. Cada código sirve para una sola cuenta.
+5. Concede **todos los permisos** de Health Connect que pide la app.
+6. Toca **"Cargar mis datos"** y revisa tu consejo en el **AI Coach**.
 
 > Android puede mostrar un aviso porque la app no viene de Play Store. Es normal en el acceso anticipado.
 
@@ -67,4 +68,4 @@ La app está **en desarrollo**: puede tener errores y recibirá mejoras.
 
 Proyecto PROJECT-IIS2026 · Advanced Programming · Yachay Tech University · 2026
 
-**Versión actual:** `v0.3.3-alpha` (acceso anticipado)
+**Versión actual:** `v0.4.0-alpha` (acceso anticipado con código de activación)
