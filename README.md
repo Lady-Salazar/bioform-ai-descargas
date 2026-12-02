@@ -1,4 +1,4 @@
-﻿# BioForm AI · Acceso anticipado
+# BioForm AI · Acceso anticipado
 
 **Tu asesor fitness con inteligencia artificial, conectado a tu smartwatch.**
 
